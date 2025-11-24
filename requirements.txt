@@ -4,3 +4,9 @@ pyaudio
 webdriver-manager
 undetected-chromedriver
 setuptools
+pyvirtualdisplay
+# Agent Dependencies
+duckduckgo-search
+spotipy
+pyttsx3
+requests

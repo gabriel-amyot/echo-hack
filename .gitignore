@@ -1,0 +1,6 @@
+venv/
+chrome_profile/
+__pycache__/
+*.pyc
+.DS_Store
+.env

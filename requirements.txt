@@ -1,0 +1,6 @@
+SpeechRecognition
+selenium
+pyaudio
+webdriver-manager
+undetected-chromedriver
+setuptools
